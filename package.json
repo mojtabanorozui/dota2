@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev":"nodemon bot.js"
+    "dev": "nodemon bot.js"
   },
   "keywords": [],
   "author": "",
@@ -12,7 +12,8 @@
   "type": "module",
   "dependencies": {
     "dotenv": "^17.4.2",
-    "grammy": "^1.44.0"
+    "grammy": "^1.44.0",
+    "socks-proxy-agent": "^10.1.0"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
