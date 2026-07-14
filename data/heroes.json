@@ -1,0 +1,973 @@
+{
+  "heroes": [
+    {
+      "id": 1,
+      "name": "Anti-Mage",
+      "internalName": "antimage",
+      "aliases": [
+        "antimage",
+        "am"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Axe",
+      "internalName": "axe",
+      "aliases": []
+    },
+    {
+      "id": 3,
+      "name": "Bane",
+      "internalName": "bane",
+      "aliases": []
+    },
+    {
+      "id": 4,
+      "name": "Bloodseeker",
+      "internalName": "bloodseeker",
+      "aliases": []
+    },
+    {
+      "id": 5,
+      "name": "Crystal Maiden",
+      "internalName": "crystal_maiden",
+      "aliases": [
+        "crystal_maiden",
+        "crystalmaiden",
+        "cm"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Drow Ranger",
+      "internalName": "drow_ranger",
+      "aliases": [
+        "drow_ranger",
+        "drowranger"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Earthshaker",
+      "internalName": "earthshaker",
+      "aliases": []
+    },
+    {
+      "id": 8,
+      "name": "Juggernaut",
+      "internalName": "juggernaut",
+      "aliases": []
+    },
+    {
+      "id": 9,
+      "name": "Mirana",
+      "internalName": "mirana",
+      "aliases": []
+    },
+    {
+      "id": 10,
+      "name": "Morphling",
+      "internalName": "morphling",
+      "aliases": []
+    },
+    {
+      "id": 11,
+      "name": "Shadow Fiend",
+      "internalName": "nevermore",
+      "aliases": [
+        "nevermore",
+        "shadowfiend",
+        "sf"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Phantom Lancer",
+      "internalName": "phantom_lancer",
+      "aliases": [
+        "phantom_lancer",
+        "phantomlancer",
+        "pl"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Puck",
+      "internalName": "puck",
+      "aliases": []
+    },
+    {
+      "id": 14,
+      "name": "Pudge",
+      "internalName": "pudge",
+      "aliases": []
+    },
+    {
+      "id": 15,
+      "name": "Razor",
+      "internalName": "razor",
+      "aliases": []
+    },
+    {
+      "id": 16,
+      "name": "Sand King",
+      "internalName": "sand_king",
+      "aliases": [
+        "sand_king",
+        "sandking",
+        "sk"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Storm Spirit",
+      "internalName": "storm_spirit",
+      "aliases": [
+        "storm_spirit",
+        "stormspirit",
+        "storm"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Sven",
+      "internalName": "sven",
+      "aliases": []
+    },
+    {
+      "id": 19,
+      "name": "Tiny",
+      "internalName": "tiny",
+      "aliases": []
+    },
+    {
+      "id": 20,
+      "name": "Vengeful Spirit",
+      "internalName": "vengefulspirit",
+      "aliases": [
+        "vengefulspirit",
+        "vs"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Windranger",
+      "internalName": "windrunner",
+      "aliases": [
+        "windrunner",
+        "wr"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Zeus",
+      "internalName": "zuus",
+      "aliases": [
+        "zuus"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Kunkka",
+      "internalName": "kunkka",
+      "aliases": []
+    },
+    {
+      "id": 25,
+      "name": "Lina",
+      "internalName": "lina",
+      "aliases": []
+    },
+    {
+      "id": 26,
+      "name": "Lion",
+      "internalName": "lion",
+      "aliases": []
+    },
+    {
+      "id": 27,
+      "name": "Shadow Shaman",
+      "internalName": "shadow_shaman",
+      "aliases": [
+        "shadow_shaman",
+        "shadowshaman",
+        "shaman",
+        "rhasta"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Slardar",
+      "internalName": "slardar",
+      "aliases": []
+    },
+    {
+      "id": 29,
+      "name": "Tidehunter",
+      "internalName": "tidehunter",
+      "aliases": []
+    },
+    {
+      "id": 30,
+      "name": "Witch Doctor",
+      "internalName": "witch_doctor",
+      "aliases": [
+        "witch_doctor",
+        "witchdoctor"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Lich",
+      "internalName": "lich",
+      "aliases": []
+    },
+    {
+      "id": 32,
+      "name": "Riki",
+      "internalName": "riki",
+      "aliases": []
+    },
+    {
+      "id": 33,
+      "name": "Enigma",
+      "internalName": "enigma",
+      "aliases": []
+    },
+    {
+      "id": 34,
+      "name": "Tinker",
+      "internalName": "tinker",
+      "aliases": []
+    },
+    {
+      "id": 35,
+      "name": "Sniper",
+      "internalName": "sniper",
+      "aliases": []
+    },
+    {
+      "id": 36,
+      "name": "Necrophos",
+      "internalName": "necrolyte",
+      "aliases": [
+        "necrolyte",
+        "necro"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "Warlock",
+      "internalName": "warlock",
+      "aliases": []
+    },
+    {
+      "id": 38,
+      "name": "Beastmaster",
+      "internalName": "beastmaster",
+      "aliases": []
+    },
+    {
+      "id": 39,
+      "name": "Queen of Pain",
+      "internalName": "queenofpain",
+      "aliases": [
+        "queenofpain",
+        "qop"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "Venomancer",
+      "internalName": "venomancer",
+      "aliases": []
+    },
+    {
+      "id": 41,
+      "name": "Faceless Void",
+      "internalName": "faceless_void",
+      "aliases": [
+        "faceless_void",
+        "facelessvoid",
+        "void"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "Wraith King",
+      "internalName": "skeleton_king",
+      "aliases": [
+        "skeleton_king",
+        "skeletonking",
+        "wraithking",
+        "wk"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "Death Prophet",
+      "internalName": "death_prophet",
+      "aliases": [
+        "death_prophet",
+        "deathprophet"
+      ]
+    },
+    {
+      "id": 44,
+      "name": "Phantom Assassin",
+      "internalName": "phantom_assassin",
+      "aliases": [
+        "phantom_assassin",
+        "phantomassassin",
+        "pa"
+      ]
+    },
+    {
+      "id": 45,
+      "name": "Pugna",
+      "internalName": "pugna",
+      "aliases": []
+    },
+    {
+      "id": 46,
+      "name": "Templar Assassin",
+      "internalName": "templar_assassin",
+      "aliases": [
+        "templar_assassin",
+        "templarassassin",
+        "ta"
+      ]
+    },
+    {
+      "id": 47,
+      "name": "Viper",
+      "internalName": "viper",
+      "aliases": []
+    },
+    {
+      "id": 48,
+      "name": "Luna",
+      "internalName": "luna",
+      "aliases": []
+    },
+    {
+      "id": 49,
+      "name": "Dragon Knight",
+      "internalName": "dragon_knight",
+      "aliases": [
+        "dragon_knight",
+        "dragonknight",
+        "dk"
+      ]
+    },
+    {
+      "id": 50,
+      "name": "Dazzle",
+      "internalName": "dazzle",
+      "aliases": []
+    },
+    {
+      "id": 51,
+      "name": "Clockwerk",
+      "internalName": "rattletrap",
+      "aliases": [
+        "rattletrap",
+        "clock"
+      ]
+    },
+    {
+      "id": 52,
+      "name": "Leshrac",
+      "internalName": "leshrac",
+      "aliases": []
+    },
+    {
+      "id": 53,
+      "name": "Nature's Prophet",
+      "internalName": "furion",
+      "aliases": [
+        "furion",
+        "naturesprophet",
+        "np",
+        "prophet"
+      ]
+    },
+    {
+      "id": 54,
+      "name": "Lifestealer",
+      "internalName": "life_stealer",
+      "aliases": [
+        "life_stealer",
+        "ls"
+      ]
+    },
+    {
+      "id": 55,
+      "name": "Dark Seer",
+      "internalName": "dark_seer",
+      "aliases": [
+        "dark_seer",
+        "darkseer",
+        "ds"
+      ]
+    },
+    {
+      "id": 56,
+      "name": "Clinkz",
+      "internalName": "clinkz",
+      "aliases": []
+    },
+    {
+      "id": 57,
+      "name": "Omniknight",
+      "internalName": "omniknight",
+      "aliases": []
+    },
+    {
+      "id": 58,
+      "name": "Enchantress",
+      "internalName": "enchantress",
+      "aliases": []
+    },
+    {
+      "id": 59,
+      "name": "Huskar",
+      "internalName": "huskar",
+      "aliases": []
+    },
+    {
+      "id": 60,
+      "name": "Night Stalker",
+      "internalName": "night_stalker",
+      "aliases": [
+        "night_stalker",
+        "nightstalker",
+        "ns"
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Broodmother",
+      "internalName": "broodmother",
+      "aliases": []
+    },
+    {
+      "id": 62,
+      "name": "Bounty Hunter",
+      "internalName": "bounty_hunter",
+      "aliases": [
+        "bounty_hunter",
+        "bountyhunter",
+        "bh"
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Weaver",
+      "internalName": "weaver",
+      "aliases": []
+    },
+    {
+      "id": 64,
+      "name": "Jakiro",
+      "internalName": "jakiro",
+      "aliases": []
+    },
+    {
+      "id": 65,
+      "name": "Batrider",
+      "internalName": "batrider",
+      "aliases": []
+    },
+    {
+      "id": 66,
+      "name": "Chen",
+      "internalName": "chen",
+      "aliases": []
+    },
+    {
+      "id": 67,
+      "name": "Spectre",
+      "internalName": "spectre",
+      "aliases": []
+    },
+    {
+      "id": 68,
+      "name": "Ancient Apparition",
+      "internalName": "ancient_apparition",
+      "aliases": [
+        "ancient_apparition",
+        "ancientapparition"
+      ]
+    },
+    {
+      "id": 69,
+      "name": "Doom",
+      "internalName": "doom_bringer",
+      "aliases": [
+        "doom_bringer",
+        "doombringer"
+      ]
+    },
+    {
+      "id": 70,
+      "name": "Ursa",
+      "internalName": "ursa",
+      "aliases": []
+    },
+    {
+      "id": 71,
+      "name": "Spirit Breaker",
+      "internalName": "spirit_breaker",
+      "aliases": [
+        "spirit_breaker",
+        "spiritbreaker",
+        "sb",
+        "barathrum"
+      ]
+    },
+    {
+      "id": 72,
+      "name": "Gyrocopter",
+      "internalName": "gyrocopter",
+      "aliases": []
+    },
+    {
+      "id": 73,
+      "name": "Alchemist",
+      "internalName": "alchemist",
+      "aliases": []
+    },
+    {
+      "id": 74,
+      "name": "Invoker",
+      "internalName": "invoker",
+      "aliases": []
+    },
+    {
+      "id": 75,
+      "name": "Silencer",
+      "internalName": "silencer",
+      "aliases": []
+    },
+    {
+      "id": 76,
+      "name": "Outworld Destroyer",
+      "internalName": "obsidian_destroyer",
+      "aliases": [
+        "obsidian_destroyer",
+        "obsidiandestroyer",
+        "outworlddestroyer",
+        "od"
+      ]
+    },
+    {
+      "id": 77,
+      "name": "Lycan",
+      "internalName": "lycan",
+      "aliases": []
+    },
+    {
+      "id": 78,
+      "name": "Brewmaster",
+      "internalName": "brewmaster",
+      "aliases": []
+    },
+    {
+      "id": 79,
+      "name": "Shadow Demon",
+      "internalName": "shadow_demon",
+      "aliases": [
+        "shadow_demon",
+        "shadowdemon"
+      ]
+    },
+    {
+      "id": 80,
+      "name": "Lone Druid",
+      "internalName": "lone_druid",
+      "aliases": [
+        "lone_druid",
+        "lonedruid"
+      ]
+    },
+    {
+      "id": 81,
+      "name": "Chaos Knight",
+      "internalName": "chaos_knight",
+      "aliases": [
+        "chaos_knight",
+        "chaosknight"
+      ]
+    },
+    {
+      "id": 82,
+      "name": "Meepo",
+      "internalName": "meepo",
+      "aliases": []
+    },
+    {
+      "id": 83,
+      "name": "Treant Protector",
+      "internalName": "treant",
+      "aliases": [
+        "treant",
+        "treantprotector"
+      ]
+    },
+    {
+      "id": 84,
+      "name": "Ogre Magi",
+      "internalName": "ogre_magi",
+      "aliases": [
+        "ogre_magi",
+        "ogremagi",
+        "ogre"
+      ]
+    },
+    {
+      "id": 85,
+      "name": "Undying",
+      "internalName": "undying",
+      "aliases": []
+    },
+    {
+      "id": 86,
+      "name": "Rubick",
+      "internalName": "rubick",
+      "aliases": []
+    },
+    {
+      "id": 87,
+      "name": "Disruptor",
+      "internalName": "disruptor",
+      "aliases": []
+    },
+    {
+      "id": 88,
+      "name": "Nyx Assassin",
+      "internalName": "nyx_assassin",
+      "aliases": [
+        "nyx_assassin",
+        "nyxassassin",
+        "nyx"
+      ]
+    },
+    {
+      "id": 89,
+      "name": "Naga Siren",
+      "internalName": "naga_siren",
+      "aliases": [
+        "naga_siren",
+        "nagasiren"
+      ]
+    },
+    {
+      "id": 90,
+      "name": "Keeper of the Light",
+      "internalName": "keeper_of_the_light",
+      "aliases": [
+        "keeper_of_the_light",
+        "keeperofthelight",
+        "kotl",
+        "keeper"
+      ]
+    },
+    {
+      "id": 91,
+      "name": "Io",
+      "internalName": "wisp",
+      "aliases": [
+        "wisp"
+      ]
+    },
+    {
+      "id": 92,
+      "name": "Visage",
+      "internalName": "visage",
+      "aliases": []
+    },
+    {
+      "id": 93,
+      "name": "Slark",
+      "internalName": "slark",
+      "aliases": []
+    },
+    {
+      "id": 94,
+      "name": "Medusa",
+      "internalName": "medusa",
+      "aliases": []
+    },
+    {
+      "id": 95,
+      "name": "Troll Warlord",
+      "internalName": "troll_warlord",
+      "aliases": [
+        "troll_warlord",
+        "trollwarlord",
+        "troll"
+      ]
+    },
+    {
+      "id": 96,
+      "name": "Centaur Warrunner",
+      "internalName": "centaur",
+      "aliases": [
+        "centaur",
+        "centaurwarrunner",
+        "cent"
+      ]
+    },
+    {
+      "id": 97,
+      "name": "Magnus",
+      "internalName": "magnataur",
+      "aliases": [
+        "magnataur",
+        "mag"
+      ]
+    },
+    {
+      "id": 98,
+      "name": "Timbersaw",
+      "internalName": "shredder",
+      "aliases": [
+        "shredder",
+        "timber"
+      ]
+    },
+    {
+      "id": 99,
+      "name": "Bristleback",
+      "internalName": "bristleback",
+      "aliases": []
+    },
+    {
+      "id": 100,
+      "name": "Tusk",
+      "internalName": "tusk",
+      "aliases": []
+    },
+    {
+      "id": 101,
+      "name": "Skywrath Mage",
+      "internalName": "skywrath_mage",
+      "aliases": [
+        "skywrath_mage",
+        "skywrathmage",
+        "sky",
+        "skywrath"
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Abaddon",
+      "internalName": "abaddon",
+      "aliases": [
+        "abbadon",
+        "ba"
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Elder Titan",
+      "internalName": "elder_titan",
+      "aliases": [
+        "elder_titan",
+        "eldertitan",
+        "et"
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Legion Commander",
+      "internalName": "legion_commander",
+      "aliases": [
+        "legion_commander",
+        "legioncommander",
+        "lc",
+        "legion"
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Techies",
+      "internalName": "techies",
+      "aliases": []
+    },
+    {
+      "id": 106,
+      "name": "Ember Spirit",
+      "internalName": "ember_spirit",
+      "aliases": [
+        "ember_spirit",
+        "emberspirit",
+        "ember"
+      ]
+    },
+    {
+      "id": 107,
+      "name": "Earth Spirit",
+      "internalName": "earth_spirit",
+      "aliases": [
+        "earth_spirit",
+        "earthspirit"
+      ]
+    },
+    {
+      "id": 108,
+      "name": "Underlord",
+      "internalName": "abyssal_underlord",
+      "aliases": [
+        "abyssal_underlord",
+        "abyssalunderlord",
+        "pitlord"
+      ]
+    },
+    {
+      "id": 109,
+      "name": "Terrorblade",
+      "internalName": "terrorblade",
+      "aliases": []
+    },
+    {
+      "id": 110,
+      "name": "Phoenix",
+      "internalName": "phoenix",
+      "aliases": []
+    },
+    {
+      "id": 111,
+      "name": "Oracle",
+      "internalName": "oracle",
+      "aliases": []
+    },
+    {
+      "id": 112,
+      "name": "Winter Wyvern",
+      "internalName": "winter_wyvern",
+      "aliases": [
+        "winter_wyvern",
+        "winterwyvern"
+      ]
+    },
+    {
+      "id": 113,
+      "name": "Arc Warden",
+      "internalName": "arc_warden",
+      "aliases": [
+        "arc_warden",
+        "arcwarden"
+      ]
+    },
+    {
+      "id": 114,
+      "name": "Monkey King",
+      "internalName": "monkey_king",
+      "aliases": [
+        "monkey_king",
+        "monkeyking",
+        "mk"
+      ]
+    },
+    {
+      "id": 119,
+      "name": "Dark Willow",
+      "internalName": "dark_willow",
+      "aliases": [
+        "dark_willow",
+        "darkwillow",
+        "willow"
+      ]
+    },
+    {
+      "id": 120,
+      "name": "Pangolier",
+      "internalName": "pangolier",
+      "aliases": []
+    },
+    {
+      "id": 121,
+      "name": "Grimstroke",
+      "internalName": "grimstroke",
+      "aliases": []
+    },
+    {
+      "id": 123,
+      "name": "Hoodwink",
+      "internalName": "hoodwink",
+      "aliases": []
+    },
+    {
+      "id": 126,
+      "name": "Void Spirit",
+      "internalName": "void_spirit",
+      "aliases": [
+        "void_spirit",
+        "voidspirit"
+      ]
+    },
+    {
+      "id": 128,
+      "name": "Snapfire",
+      "internalName": "snapfire",
+      "aliases": []
+    },
+    {
+      "id": 129,
+      "name": "Mars",
+      "internalName": "mars",
+      "aliases": []
+    },
+    {
+      "id": 131,
+      "name": "Ringmaster",
+      "internalName": "ringmaster",
+      "aliases": [
+        "ring"
+      ]
+    },
+    {
+      "id": 135,
+      "name": "Dawnbreaker",
+      "internalName": "dawnbreaker",
+      "aliases": []
+    },
+    {
+      "id": 136,
+      "name": "Marci",
+      "internalName": "marci",
+      "aliases": []
+    },
+    {
+      "id": 137,
+      "name": "Primal Beast",
+      "internalName": "primal_beast",
+      "aliases": [
+        "primal_beast",
+        "primalbeast",
+        "pb",
+        "beast"
+      ]
+    },
+    {
+      "id": 138,
+      "name": "Muerta",
+      "internalName": "muerta",
+      "aliases": []
+    },
+    {
+      "id": 145,
+      "name": "Kez",
+      "internalName": "kez",
+      "aliases": []
+    },
+    {
+      "id": 155,
+      "name": "Largo",
+      "internalName": "largo",
+      "aliases": []
+    }
+  ]
+}

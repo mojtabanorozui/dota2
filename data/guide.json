@@ -1,0 +1,17 @@
+{
+    "antimage": {
+      "skillBuild": "Mana Break > Blink > Spell Shield, max Mana Break first, Blink second",
+      "items": ["Battle Fury", "Manta Style", "Black King Bar"],
+      "tips": "Farm efficiently with Battle Fury, avoid fights until core items, look for pickoffs with Blink + Mana Break on isolated targets."
+    },
+    "pudge": {
+      "skillBuild": "Meat Hook > Rot > Flesh Heap, max Hook first",
+      "items": ["Blade Mail", "Aghanim's Shard", "Force Staff"],
+      "tips": "Land hooks from fog or narrow chokepoints, use Rot to zone melee heroes off creeps, Dismember to secure kills."
+    },
+    "invoker": {
+      "skillBuild": "Depends on build (Quas-Wex or Quas-Exort), prioritize orb stats early",
+      "items": ["Hand of Midas", "Black King Bar", "Aghanim's Scepter"],
+      "tips": "Learn a few core spell combos before playing ranked, positioning matters more than mechanics at first."
+    }
+  }
